@@ -31,8 +31,8 @@ const Payment = () => {
   }, []);
 
   const paymentDetails = {
-    accountNumber: "9070290921",
-    accountName: "Kargwak Alpha",
+    accountNumber: "1744825894",
+    accountName: "ABDULRAHIM IBRAHIM",
     bank: "SMARTCASH PSB",
     amount: "₦18,600",
   };
