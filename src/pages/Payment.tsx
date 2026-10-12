@@ -31,10 +31,10 @@ const Payment = () => {
   }, []);
 
   const paymentDetails = {
-    accountNumber: "1744825894",
-    accountName: "ABDULRAHIM IBRAHIM",
-    bank: "SMARTCASH PSB",
-    amount: "₦18,600",
+    accountNumber: "0226109184",
+    accountName: "ESTHER BADMUS",
+    bank: "MOMO PSB",
+    amount: "₦18,500",
   };
 
   useEffect(() => {
