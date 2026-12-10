@@ -31,8 +31,8 @@ const Payment = () => {
   }, []);
 
   const paymentDetails = {
-    accountNumber: "0309085323",
-    accountName: "PRECIOUS PIRFA",
+    accountNumber: "5107786791",
+    accountName: "OBED BULUS SUNDAY",
     bank: "MOMO PSB",
     amount: "₦18,500",
   };
