@@ -31,8 +31,8 @@ const Payment = () => {
   }, []);
 
   const paymentDetails = {
-    accountNumber: "5107786791",
-    accountName: "OBED BULUS SUNDAY",
+    accountNumber: "0152135785",
+    accountName: "KEDI DAJAN",
     bank: "MOMO PSB",
     amount: "₦18,500",
   };
